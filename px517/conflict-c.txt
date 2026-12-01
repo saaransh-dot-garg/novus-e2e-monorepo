@@ -1,0 +1,3 @@
+header c
+shared line
+footer c
