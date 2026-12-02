@@ -1,6 +1,6 @@
 # Fieldnotes
 
-Note-taking for field researchers, owned by the customer.
+Note-taking for field researchers, owned by the customer team.
 
 | Workspace     | What it is                                                                                                                           | Port |
 | ------------- | ------------------------------------------------------------------------------------------------------------------------------------ | ---- |
