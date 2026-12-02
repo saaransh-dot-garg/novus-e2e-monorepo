@@ -4,3 +4,4 @@ dist
 
 # Pendo local snippet cache
 .pendo-cache/
+.pendo-tmp/
