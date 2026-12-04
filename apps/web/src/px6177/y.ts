@@ -1,0 +1,14 @@
+export function openY(id: string): string {
+  const opened = `open-${id}`;
+  return opened;
+}
+
+export function saveY(id: string, draft: string): string {
+  const saved = `${id}:${draft}`;
+  return saved;
+}
+
+export function closeY(id: string): string {
+  const closed = `closed-${id}`;
+  return closed;
+}
