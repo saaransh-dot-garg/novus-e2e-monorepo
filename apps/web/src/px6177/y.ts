@@ -5,6 +5,7 @@ export function openY(id: string): string {
 
 export function saveY(id: string, draft: string): string {
   const saved = `${id}:${draft}`;
+  window.pendo?.track("y_note_saved", { id });
   return saved;
 }
 
