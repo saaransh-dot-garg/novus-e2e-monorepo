@@ -9,6 +9,6 @@ export function saveY(id: string, draft: string): string {
 }
 
 export function closeY(id: string): string {
-  const closed = `closed-${id}`;
+  const closed = `closed:${id}`;
   return closed;
 }
