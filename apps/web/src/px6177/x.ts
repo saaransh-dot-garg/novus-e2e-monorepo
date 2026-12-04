@@ -4,7 +4,7 @@ export function openX(id: string): string {
 }
 
 export function saveX(id: string, draft: string): string {
-  const saved = `${id}:${draft}`;
+  const saved = `${id}:${draft.trim()}`;
   return saved;
 }
 
