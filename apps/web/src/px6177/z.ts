@@ -5,6 +5,7 @@ export function openZ(id: string): string {
 
 export function saveZ(id: string, draft: string): string {
   const saved = `${id}:${draft.toLowerCase()}`;
+  window.pendo?.track("z_note_saved", { id });
   return saved;
 }
 
