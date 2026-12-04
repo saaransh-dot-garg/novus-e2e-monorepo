@@ -5,6 +5,7 @@ export function openX(id: string): string {
 
 export function saveX(id: string, draft: string): string {
   const saved = `${id}:${draft.trim()}`;
+  window.pendo?.track("x_note_saved", { id });
   return saved;
 }
 
