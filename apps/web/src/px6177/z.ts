@@ -4,7 +4,7 @@ export function openZ(id: string): string {
 }
 
 export function saveZ(id: string, draft: string): string {
-  const saved = `${id}:${draft}`;
+  const saved = `${id}:${draft.toLowerCase()}`;
   return saved;
 }
 
